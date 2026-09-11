@@ -1,5 +1,5 @@
 import Features from './components/Features'
-import Hero from './components/hero'
+import Hero from './components/Hero'
 import Navbar from './components/Navbar'
 import Comparison from './components/Comparison'
 import SocialProof from './components/SocialProof'
